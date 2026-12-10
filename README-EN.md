@@ -8,8 +8,15 @@
 <p align="center">
   <a href="README.md">🇨🇳 中文</a>
   &nbsp;·
-  <a href="https://github.com/liliBestCoder/ghost-proxifier/releases" target="_blank">Download</a>
+  <a href="https://ghostproxifier.com/" target="_blank"><b>Pro GUI Website</b></a>
+  &nbsp;·
+  <a href="https://github.com/liliBestCoder/ghost-proxifier/releases" target="_blank">Open-source CLI Download</a>
 </p>
+
+> [!TIP]
+> **Looking for a graphical interface?** Visit the [Ghost Proxifier Pro website](https://ghostproxifier.com/) to learn more and download the GUI version, featuring a modern UI, process rule management, and a traffic dashboard.
+>
+> This repository and its Releases provide the **Ghost Proxifier open-source command-line version**.
 
 <p align="center">
   <a href="#background">Background</a>
@@ -29,10 +36,6 @@
 
 <p align="center">
   Process-level transparent proxy — Hook Winsock API via DLL injection to transparently forward all network traffic from a target process through an HTTP proxy. No route table changes, no routing rules.
-</p>
-
-<p align="center">
-  🚀 <a href="https://ghostproxifier.com/" target="_blank"><b>Ghost Proxifier Pro</b></a> — Modern UI, process rules, traffic panel, and more
 </p>
 
 ---

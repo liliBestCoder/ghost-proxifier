@@ -8,8 +8,15 @@
 <p align="center">
   <a href="README-EN.md">🇬🇧 English</a>
   &nbsp;·
-  <a href="https://github.com/liliBestCoder/ghost-proxifier/releases" target="_blank">Download</a>
+  <a href="https://ghostproxifier.com/index_zh.html" target="_blank"><b>Pro 图形界面版官网</b></a>
+  &nbsp;·
+  <a href="https://github.com/liliBestCoder/ghost-proxifier/releases" target="_blank">开源命令行版下载</a>
 </p>
+
+> [!TIP]
+> **寻找图形界面版本？** 前往 [Ghost Proxifier Pro 官网](https://ghostproxifier.com/index_zh.html) 查看介绍并下载，支持现代化 UI、进程规则管理和流量面板等功能。
+>
+> 本仓库及其 Releases 提供 **Ghost Proxifier 开源命令行版**。
 
 <p align="center">
   <a href="#背景">背景</a>
@@ -29,10 +36,6 @@
 
 <p align="center">
   进程级透明代理工具 — 通过 DLL 注入 Hook Winsock API，将目标进程的所有网络流量透明转发到 HTTP 代理。无需修改路由表，无需指定路由规则。
-</p>
-
-<p align="center">
-  🚀 <a href="https://ghostproxifier.com/" target="_blank"><b>Ghost Proxifier Pro</b></a> — 带现代化 UI、进程规则管理、流量面板等高级功能
 </p>
 
 ---
